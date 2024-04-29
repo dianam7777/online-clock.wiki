@@ -1,0 +1,16 @@
+
+![image](https://github.com/dianam7777/online-clock/assets/111431943/29b2a429-8f51-4b92-88b1-01ff0ff17167)
+
+Online Clock is a convenient service that provides many benefits and opportunities for everyone who values their time and wants to start the day with a positive attitude. 
+The [https://onliveclock.com/alarmclock/](https://onliveclock.com/alarmclock/) web application is available directly through a web browser. This is very convenient, because you do not need to download and install anything, but you can just open the desired application and use it. Online Clock works in the latest versions of major desktop web browsers, including Google Chrome, Internet Explorer, Mozilla Firefox and Opera. 
+[Online Clock](https://onliveclock.com/) is a client program. This means that after the page loads, the alarm clock will work even if the Internet connection is lost. An internet connection is only required to play content from YouTube, radio, voice over notes, launch pages, and download background sounds. 
+The advantages of Online Clock include the ability to set multiple alarms for different times of the day, choose a melody for each of them, adjust the volume of the sound and even connect the radio. The service allows you to create and save personal settings for each day of the week, which is especially convenient for those who have a different alarm clock mode on weekdays and weekends. 
+In addition, the Online Clock website has services such as: 
+- [online photo editing](https://mara.photos/); 
+- web media center (media player, voice recorder, speech recognition program and text conversion device); 
+- online photo booth and digital mirror; 
+- relaxing landscapes and sounds of nature; 
+- computer wallpapers, desktop backgrounds; 
+- [system scanner](https://system-scanner.net/). 
+The Online Clock service provides a reliable and effective tool for time management and productivity improvement, as well as helps to start the day with a good mood and positivity.
+
